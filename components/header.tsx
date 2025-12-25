@@ -1,10 +1,14 @@
+'use client';
+
 import React from 'react';
 import { Avatar } from './ui/avatar';
 import { AvatarFallback, AvatarImage } from '@radix-ui/react-avatar';
 import { ModeToggle } from './mode-toggle';
-import Link from 'next/link';
+import { Link } from '@/i18n/routing';
 import { Github, Linkedin } from 'lucide-react';
 import { TabsDemo } from './button-link';
+import { LanguageSwitcher } from './language-switcher';
+import { useTranslations } from 'next-intl';
 
 interface Icon {
   src: JSX.Element;
@@ -26,6 +30,8 @@ const icons: Icon[] = [
 ];
 
 const Header: React.FC = () => {
+  const t = useTranslations('Header');
+
   return (
     <header className='max-w-[1200px] m-auto sm:sticky sm:top-0'>
       <div className='px-2 pt-3 sm:p-5 flex justify-between gap-2'>
@@ -51,6 +57,7 @@ const Header: React.FC = () => {
               </li>
             ))}
           </ul>
+          <LanguageSwitcher />
           <ModeToggle />
         </div>
       </div>
