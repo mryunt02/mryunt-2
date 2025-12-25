@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "github": "Github",
+    "linkedin": "Linkedin"
+  },
+  "Navigation": {
+    "aboutMe": "Hakkımda"
+  },
+  "AboutMe": {
+    "greeting": "Merhaba, 👋 Ben",
+    "name": "Buğrahan",
+    "title": "Front-end Geliştirici",
+    "description": "Ölçeklenebilir ve güvenilir front-end sistemleri geliştirmeye ve sürdürmeye odaklanan yazılım mühendisi.",
+    "location": "Sivas, Türkiye",
+    "education": "Sivas Cumhuriyet Üniversitesi, Bilgisayar Mühendisliği",
+    "learning": "Bu günlerde react query öğreniyorum.",
+    "findMe": "Beni burada bulabilirsiniz",
+    "funFact": "Eğlenceli bilgi: Büyük bir Star Wars hayranıyım.",
+    "downloadCV": "CV İndir",
+    "sendEmail": "E-posta Gönder"
+  },
+  "Skills": {
+    "title": "Yetenekler"
+  },
+  "Projects": {
+    "title": "Projeler",
+    "usedTools": "Kullanılan Araçlar:",
+    "items": {
+      "fitTrack": {
+        "name": "FitTrack",
+        "description": "FitTrack, kullanıcıların günlük aktivitelerini izlemelerine, fitness hedefleri belirlemelerine ve zaman içindeki ilerlemelerini takip etmelerine olanak tanıyan bir fitness takip uygulamasıdır. Uygulama, temiz ve sezgisel bir tasarıma sahip olup adımlar, mesafe ve yakılan kaloriler için Google Gemini AI ile entegre çalışır. Ek özellikler arasında antrenman takibi ve egzersiz günlüğü, beslenme izleme ve yemek planlama, grafiklerle ilerleme görselleştirme ve kişiselleştirilmiş fitness hedefleri bulunur."
+      },
+      "projectManagement": {
+        "name": "Proje Yönetim Sistemi",
+        "description": "Frontend için Next.js ve Backend için Express.js kullanarak bir proje yönetim sistemi geliştirdim. Sistem, kullanıcıların projeler oluşturmasına, güncellemesine ve silmesine, ayrıca ekip üyelerine görevler atamasına olanak tanır. Uygulama temiz, sezgisel bir tasarıma sahip olup veri depolama için MongoDB ile entegre çalışır."
+      },
+      "aiMatchPrediction": {
+        "name": "AI Maç Tahmini",
+        "description": "Frontend için React.js, Backend için Express.js ve maç tahmini için Gemini AI kullanarak bir Maç Tahmin Sistemi geliştirdim. Sistem, kullanıcıların geçmiş verilere ve makine öğrenimi algoritmalarına dayanarak futbol maçlarının sonucunu tahmin etmelerine olanak tanır. Uygulama temiz, sezgisel bir tasarıma sahip olup doğru tahminler için Gemini AI ile entegre çalışır."
+      },
+      "portfolio": {
+        "name": "Portfolyo Web Sayfası",
+        "description": "MacBook ekranına benzeyen duyarlı bir portfolyo web sitesi tasarladım ve geliştirdim. React.js ile oluşturulan site, projelerimi, becerilerimi ve deneyimlerimi temiz, kullanıcı dostu bir tasarımla sergiler."
+      },
+      "rickAndMorty": {
+        "name": "Rick and Morty",
+        "description": "Rick and Morty API'sini kullanarak, hayranların favori karakterleri hakkında detaylı bilgileri keşfetmelerine olanak tanıyan kullanıcı dostu bir uygulama geliştirdim. Uygulama, sorunsuz ve ilgi çekici bir kullanıcı deneyimi sağlayan sezgisel bir tasarıma sahiptir."
+      },
+      "aphelios": {
+        "name": "Aphelios.",
+        "description": "Bu, favori League of Legends karakterim Aphelios'a odaklanan bir React.js uygulamasıdır. Uygulama, Aphelios'un çeşitli yeteneklerini ve hikayesini etkileşimli ve ilgi çekici tasarıma vurgu yaparak sergiler."
+      },
+      "a11yGuide": {
+        "name": "Erişilebilirlik Rehberi",
+        "description": "Kapsayıcı ve kullanıcı dostu web siteleri oluşturmanın önemine odaklanan etkileşimli bir web erişilebilirliği rehberi oluşturdum. Rehber, geliştiricilerin projelerinin erişilebilirliğini iyileştirmelerine yardımcı olacak çeşitli araçlar ve kaynaklar içerir."
+      },
+      "weatherApp": {
+        "name": "Hava Durumu Uygulaması",
+        "description": "Türkiye'deki şehirler için gerçek zamanlı hava durumu güncellemeleri sunan React tabanlı bir Hava Durumu Uygulaması geliştirdim. Uygulama, basit, kullanıcı dostu bir arayüze sahip olup doğru tahminler sağlamak için API'lerle entegre çalışır."
+      },
+      "boxSizing": {
+        "name": "Box Sizing'i Anlama",
+        "description": "Box-sizing'in düzen üzerindeki etkilerini gösteren JavaScript tabanlı etkileşimli bir araç geliştirdim. Araç, kullanıcıların content-box ve border-box arasındaki farkları gerçek zamanlı olarak görselleştirmek için padding, margin ve border uygulamalarına olanak tanır."
+      }
+    }
+  },
+  "Experience": {
+    "title": "Deneyim",
+    "items": {
+      "fillLabs": {
+        "title": "Full-Stack Geliştirici",
+        "company": "Fill-Labs",
+        "date": "Oca 2025 - Devam Ediyor"
+      },
+      "jotform": {
+        "title": "UI Geliştirici Stajyeri",
+        "company": "Jotform",
+        "date": "Haz 2024 - Ağu 2024"
+      }
+    }
+  },
+  "Certifications": {
+    "title": "Lisanslar & Sertifikalar",
+    "issued": "Verilme Tarihi",
+    "items": {
+      "aiFullstack": {
+        "title": "Fullstack Geliştiriciler için AI | Skill:Up",
+        "company": "Re:Coded",
+        "date": "Ara 2024"
+      },
+      "typescript": {
+        "title": "TypeScript",
+        "company": "Scrimba",
+        "date": "Ara 2024"
+      },
+      "advancedReact": {
+        "title": "İleri Seviye React",
+        "company": "Scrimba",
+        "date": "Ara 2024"
+      },
+      "jsAlgorithms": {
+        "title": "JavaScript Algoritmaları ve Veri Yapıları",
+        "company": "freeCodeCamp",
+        "date": "Şub 2024"
+      }
+    }
+  },
+  "LanguageSwitcher": {
+    "label": "Dil"
+  }
+}
